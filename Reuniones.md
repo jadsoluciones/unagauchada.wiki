@@ -1,4 +1,4 @@
-En esta sección se encuentran las minutas de las reuniones presenciales o virtuales.
+En la presente sección se encuentran las minutas de las reuniones presenciales o virtuales.
 ***
 ### Entrevista N°1:
 
