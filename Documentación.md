@@ -1,3 +1,5 @@
+En esta sección publicaremos las distintas entregas de la documentación necesaria para el proyecto.
+***
 ## Entrega 1:
 Entrevistas + Cuestionario + SRS
 
