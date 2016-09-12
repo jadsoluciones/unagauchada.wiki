@@ -4,3 +4,17 @@ Entrevistas + Cuestionario + SRS
 [Link](www.google.com) de descarga
 
 ## Entrega 2:
+Diagrama de clases + Pila de Producto
+
+[Link](www.google.com) de descarga
+
+## Entrega 3:
+Planificación + Interfaz de Usuario
+
+[Link](www.google.com) de descarga
+
+## Entrega 4:
+Riesgos
+
+[Link](www.google.com) de descarga
+
