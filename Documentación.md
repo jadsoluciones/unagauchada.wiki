@@ -1,21 +1,21 @@
 En esta sección publicaremos las distintas entregas de la documentación necesaria para el proyecto.
 ***
-## Entrega 1:
+### Entrega 1:
 Entrevistas + Cuestionario + SRS
 
 [Link](www.google.com) de descarga
 
-## Entrega 2:
+### Entrega 2:
 Diagrama de clases + Pila de Producto
 
 [Link](www.google.com) de descarga
 
-## Entrega 3:
+### Entrega 3:
 Planificación + Interfaz de Usuario
 
 [Link](www.google.com) de descarga
 
-## Entrega 4:
+### Entrega 4:
 Riesgos
 
 [Link](www.google.com) de descarga
