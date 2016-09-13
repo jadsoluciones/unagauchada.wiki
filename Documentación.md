@@ -1,7 +1,10 @@
-En la presente sección publicaremos las distintas entregas de la documentación necesaria para el proyecto.
+En la presente sección publicaremos las distintas entregas de la documentación necesaria para el proyecto, cada una con un identificador.
 ***
 ### Entrega 1:
-Entrevistas + Cuestionario + SRS
+Entrevista N°1 (e01)  
+Entrevista N°2 (e02)  
+Cuestionario (c01)  
+SRS (srs)  
 
 [Link](www.google.com) de descarga
 
