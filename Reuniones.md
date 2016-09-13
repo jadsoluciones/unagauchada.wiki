@@ -1,4 +1,4 @@
-En la presente sección se encuentran las minutas de las reuniones presenciales o virtuales con sus identificadores correspondientes.
+En la presente sección se encuentran las minutas de las reuniones presenciales o virtuales con sus identificadores correspondientes. Los documentos se encuentran en la página [Documentación](https://github.com/jadsoluciones/unagauchada/wiki/Reuniones/Documentacion).
 ***
 ### Entrevista N°1 (Identificador e01):
 
