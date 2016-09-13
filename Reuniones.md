@@ -1,6 +1,6 @@
-En la presente sección se encuentran las minutas de las reuniones presenciales o virtuales.
+En la presente sección se encuentran las minutas de las reuniones presenciales o virtuales con sus identificadores correspondientes.
 ***
-### Entrevista N°1:
+### Entrevista N°1 (Identificador e01):
 
 * Lugar: Facultad de Informática, Universidad Nacional de La Plata.
 * Fecha/Hora/Duración de la entrevista: 07/09/16 - 13:30hs - 25 min.
