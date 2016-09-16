@@ -4,7 +4,12 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 
 * Lugar: Facultad de Informática, Universidad Nacional de La Plata.
 * Fecha/Hora/Duración de la entrevista: 07/09/16 - 13:30hs - 25 min.
-* Entrevistado: Nancy - Cargo: Junto a su marido, dueños del blog.
+* Entrevistado: Netramonti, Nancy - Cargo: Junto a Sunetri Ulises, dueños del blog.
 * Objetivo a lograr: Primer encuentro. Conocer al cliente y obtener requerimientos.
 
+### Entrevista N°2 (Identificador e02):
+* Lugar: Facultad de Informática, Universidad Nacional de La Plata.
+* Fecha/Hora/Duración de la entrevista: 14/09/16 - 14:20hs - 15 min.
+* Entrevistado: Netramonti, Nancy - Cargo: Junto a Sunetri Ulises, dueños del blog.
+* Objetivo a lograr: Profundizar en temas tratados en la primer entrevista. Confirmar aspectos que no habían quedado claros. 
 
