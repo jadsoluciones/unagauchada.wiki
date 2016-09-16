@@ -3,7 +3,7 @@ En la presente sección publicaremos las distintas entregas de la documentación
 ### Entrega 1:
 Entrevista N°1 (e01)  
 Entrevista N°2 (e02)  
-Cuestionario (c01)  
+Cuestionario destinado a los clientes(c01)  
 SRS (srs)  
 
 [Link](www.google.com) de descarga
