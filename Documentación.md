@@ -8,7 +8,7 @@ SRS (srs)  [Descargar PDF] (https://goo.gl/RUIRMI) / [Abrir Doc] (https://goo.gl
 
 
 ### Entrega 2:
-Diagrama de clases [Descargar imagen] (https://goo.gl/CS2SKH)  [2] (https://goo.gl/lfZSSP)
+Diagrama de clases (d01) [Descargar imagen] (https://goo.gl/CS2SKH)  
 Pila de Producto
 
 
