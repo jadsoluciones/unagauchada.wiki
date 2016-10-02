@@ -9,7 +9,7 @@ SRS (srs)  [Descargar PDF] (https://goo.gl/RUIRMI) / [Abrir Doc] (https://goo.gl
 
 ### Entrega 2:
 Diagrama de clases (d01) [Descargar imagen] (https://goo.gl/CS2SKH)  
-Pila de Producto en Pivotal Tracker
+Pila de Producto (sólo como miembro del proyecto en Pivotal Tracker) [Link] (https://goo.gl/tku6VE)
 
 
 ### Entrega 3:
