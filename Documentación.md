@@ -13,10 +13,10 @@ Pila de Producto (sólo como miembro del proyecto en Pivotal Tracker) [Link] (ht
 
 
 ### Entrega 3:
-Planificación + Interfaz de Usuario
+Plan de Gestión de Proyecto (pgp)
 
 
 ### Entrega 4:
-Riesgos
+Riesgos + Interfaz
 
 
