@@ -17,7 +17,7 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 * Lugar: Facultad de Informática, Universidad Nacional de La Plata.
 * Fecha/Hora/Duración de la entrevista: 26/10/16 - 13:40hs - 30 min.
 * Integrantes de la reunión: Netramonti, Nancy (Product Owner), Bonifacio, Augusto (Scrum Master), Espinoza, Juan Manuel y Arambarri, Delfina (Scrum Team).
-* Una vez ordenadas las HU (Historias de Usuario) por la Product Owner, se discutieron las mismas (tanto Scrum Master como Product Owner y Scrum Team), asignándoles esfuerzo y seleccionando las que se realizarán en el Sprint N°1. 
+* Una vez ordenadas las HU (Historias de Usuario) por la Product Owner, se discutieron las mismas (tanto Scrum Team como Product Owner y Scrum Master), asignándoles esfuerzo y seleccionando las que se realizarán en el Sprint N°1. 
 
 ### Sprint N°1:
 * Duración: Desde 26/10/16 hasta 07/11/16.
