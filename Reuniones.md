@@ -13,3 +13,12 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 * Entrevistado: Netramonti, Nancy - Cargo: Junto a Sunetri Ulises, dueños del blog.
 * Objetivo a lograr: Profundizar en temas tratados en la primer entrevista. Confirmar aspectos que no habían quedado claros. 
 
+### Planificación Sprint N°1:
+* Lugar: Facultad de Informática, Universidad Nacional de La Plata.
+* Fecha/Hora/Duración de la entrevista: 26/10/16 - 13:40hs - 30 min.
+* Integrantes de la reunión: Netramonti, Nancy (Product Owner), Bonifacio, Augusto (Scrum Master), Espinoza, Juan Manuel y Arambarri, Delfina (Scrum Team).
+* Una vez ordenadas las HU (Historias de Usuario) por la Product Owner, se discutieron las mismas (tanto Scrum Master como Product Owner y Scrum Team), asignándoles esfuerzo y seleccionando las que se realizarán en el Sprint N°1. 
+
+### Sprint N°1:
+* Duración: Desde 26/10/16 hasta 07/11/16.
+* Contenido: Se trabaja en el módulo de logros, de sesión de usuario y página principal de la aplicación.
