@@ -4,11 +4,11 @@ En la presente sección publicaremos las distintas entregas de la documentación
 Entrevista N°1 (e01) [Descargar PDF] (https://goo.gl/oy19ds) / [Abrir Doc] (https://goo.gl/za4t3T)  
 Entrevista N°2 (e02)  [Descargar PDF] (https://goo.gl/9HI86D) / [Abrir Doc] (https://goo.gl/G9IrFA)  
 Cuestionario (c01) [Descargar PDF] (https://goo.gl/bwYh0B) / [Abrir Doc] (https://goo.gl/a0hUxT)  
-SRS (srs)  [Descargar PDF] (https://dl.dropboxusercontent.com/u/13230916/erd.pdf)
+SRS (srs)  [Abrir Doc] (https://docs.google.com/document/d/1HIVzmxUVweoifzJoOKT2HZQ86YbAtdCUM5RTH3xy45M/edit?usp=sharing)
 
 
 ### Entrega 2:
-Diagrama de clases (d01) [Descargar imagen] (https://goo.gl/CS2SKH)  
+Diagrama de clases (d01) [Descargar imagen] (https://dl.dropboxusercontent.com/u/13230916/erd.pdf)  
 Pila de Producto (sólo como miembro del proyecto en Pivotal Tracker) [Link] (https://goo.gl/tku6VE)
 
 
