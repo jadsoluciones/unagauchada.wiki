@@ -1,4 +1,4 @@
-En la presente sección se encuentran las minutas de las reuniones presenciales o virtuales con sus identificadores correspondientes. Los documentos se encuentran en la página [Documentación](https://github.com/jadsoluciones/unagauchada/wiki/Documentaci%C3%B3n).
+En la presente sección se encuentran las minutas de las reuniones presenciales o virtuales con sus identificadores correspondientes e información relevante del proceso de Scrum. Los documentos se encuentran en la página [Documentación](https://github.com/jadsoluciones/unagauchada/wiki/Documentaci%C3%B3n).
 ***
 ### Entrevista N°1 (Identificador e01):
 
@@ -22,3 +22,7 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 ### Sprint N°1:
 * Duración: Desde 26/10/16 hasta 07/11/16.
 * Contenido: Se trabaja en el módulo de logros, de sesión de usuario y página principal de la aplicación.
+* Módulo de logros finalizado el 04/11/16.
+* Módulo de sesión de usuario finalizado el 04/11/16.
+* Página principal y visualización de gauchadas finalizado el 31/10/16.
+* Aplicación subida a Heroku el 06/11/16.
