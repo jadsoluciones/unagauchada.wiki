@@ -20,7 +20,7 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 * Una vez ordenadas las HU (Historias de Usuario) por la Product Owner, se discutieron las mismas (tanto Scrum Team como Product Owner y Scrum Master), asignándoles esfuerzo a través del método Planning Poker y seleccionando las que se realizarán en el Sprint N°1. 
 
 ### Sprint N°1:
-* Duración: Desde 26/10/16 hasta 07/11/16.
+* Duración: Desde 26/10/16 hasta 09/11/16.
 * Contenido: Se trabaja en el módulo de logros, de sesión de usuario y página principal de la aplicación.
 * Módulo de logros finalizado el 04/11/16.
 * Módulo de sesión de usuario finalizado el 04/11/16.
