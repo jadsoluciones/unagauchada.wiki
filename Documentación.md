@@ -17,7 +17,7 @@ Plan de Gestión de Proyecto (pgp) [Descargar PDF] (https://goo.gl/wh0yZ8) / [Ab
 
 
 ### Entrega 4:
-Riesgos (r01) [Descargar PDF] (https://goo.gl/knfjkC) / [Abrir Doc] (https://goo.gl/3vbiiU)
+Riesgos (r01) [Descargar PDF] (https://goo.gl/knfjkC) / [Abrir Doc] (https://goo.gl/3vbiiU)  
 Interfaz (i01) [Descargar PDF] (https://goo.gl/qaoFAY) / [Abrir Doc] (https://goo.gl/77ggsh)
 
 
