@@ -26,3 +26,24 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 * Módulo de sesión de usuario finalizado el 04/11/16.
 * Página principal y visualización de gauchadas finalizado el 31/10/16.
 * Aplicación subida a Heroku el 06/11/16.
+
+### Demo N°1:
+* Lugar: Universidad Nacional de La Plata.
+* Fecha/Hora/Duración de la demo: 09/11/16 - 13:00hs - 30 min.
+* Integrantes de la reunión: Netramonti, Nancy (Product Owner), Bonifacio, Augusto (Scrum Master), Espinoza, Juan Manuel y Arambarri, Delfina (Scrum Team).
+* El Product Owner verificó las HU, seleccionadas en el sprint 1, estableciendo si se habían cumplido los objetivos para aprobarla o en caso contrario rechazarlas. Se rechazaron dos HU, a las cuales les faltaban un requisito de aceptación a cada una.
+
+### Planificación Sprint N°2
+* Lugar: Facultad de Informática, Universidad Nacional de La Plata.
+* Fecha/Hora/Duración de la entrevista: 09/11/16 - 13:30hs - 20 min.
+* Integrantes de la reunión: Netramonti, Nancy (Product Owner), Espinoza, Juan Manuel (Scrum Master), Bonifacio, Ausgusto y Arambarri, Delfina(Scrum Team).
+* Discutieron las HU (tanto Scrum Team como Product Owner y Scrum Master) que se encontraban en la pila de historias, asignándoles esfuerzo a través del método Planning Poker y seleccionando las que se realizarán en el Sprint N°2.
+
+### Sprint N°2:
+* Duración: Desde 09/11/16 hasta 23/11/16.
+* Contenido: Se corrigieron las dos HU que no habían cumplido con los requisitos del Product Owner. Se trabaja en el módulo de gauchadas, perfil de usuario, adquisición de puntos y filtros de gauchadas.
+* Módulo de gauchadas iniciado el 10/11/16 finalizado --/--/--.
+* Módulo filtro de gauchadas iniciado el 11/11/16 finalizado --/--/--.
+* Módulo perfil de usuario iniciado el 11/11/16 finalizado el --/--/--.
+* Módulo de adquisición de puntos iniciado 11/11/16 finalizado el --/--/--.
+* Aplicación subida a Heroku el --/--/--.
