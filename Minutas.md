@@ -42,8 +42,8 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 ### Sprint N°2:
 * Duración: Desde 09/11/16 hasta 23/11/16.
 * Contenido: Se corrigieron las dos HU que no habían cumplido con los requisitos del Product Owner. Se trabaja en el módulo de gauchadas, perfil de usuario, adquisición de puntos y filtros de gauchadas.
-* Módulo de gauchadas iniciado el 10/11/16 finalizado --/--/--.
-* Módulo filtro de gauchadas iniciado el 11/11/16 finalizado --/--/--.
-* Módulo perfil de usuario iniciado el 11/11/16 finalizado el --/--/--.
-* Módulo de adquisición de puntos iniciado 11/11/16 finalizado el --/--/--.
-* Aplicación subida a Heroku el --/--/--.
+* Módulo de gauchadas iniciado el 10/11/16 finalizado 22/11/16.
+* Módulo filtro de gauchadas iniciado el 11/11/16 finalizado 22/11/16.
+* Módulo perfil de usuario iniciado el 11/11/16 finalizado el 22/11/16.
+* Módulo de adquisición de puntos iniciado 11/11/16 finalizado el 22/11/16.
+* Aplicación subida a Heroku el 23/11/16.
