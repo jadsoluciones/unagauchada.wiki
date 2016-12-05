@@ -48,6 +48,13 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 * Módulo de adquisición de puntos iniciado 11/11/16 finalizado el 22/11/16.
 * Aplicación subida a Heroku el 23/11/16.
 
+
+### Demo N°2:
+* Lugar: Universidad Nacional de La Plata.
+* Fecha/Hora/Duración de la demo: 23/11/16 - 13:00hs - 30 min.
+* Integrantes de la reunión: Netramonti, Nancy (Product Owner), Espinoza, Juan Manuel (Scrum Master), Bonifacio, Augusto y Arambarri, Delfina (Scrum Team).
+* El Product Owner verificó las HU, seleccionadas para el sprint 2, estableciendo si se habían cumplido los objetivos para aprobarla o en caso contrario rechazarlas. Se rechazaron tres HU, a las cuales les faltaban un requisito de aceptación a cada una.
+
 ### Planificación Sprint N°3:
 * Lugar: Facultad de Informática, Universidad Nacional de La Plata.
 * Fecha/Hora/Duración de la entrevista: 23/11/16 - 13:00hs - 20 min.
