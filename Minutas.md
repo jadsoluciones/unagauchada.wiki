@@ -57,7 +57,7 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 
 ### Planificación Sprint N°3:
 * Lugar: Facultad de Informática, Universidad Nacional de La Plata.
-* Fecha/Hora/Duración de la entrevista: 23/11/16 - 13:00hs - 20 min.
+* Fecha/Hora/Duración de la entrevista: 23/11/16 - 13:30hs - 20 min.
 * Integrantes de la reunión: Netramonti, Nancy (Product Owner), Arambarri, Delfina(Scrum Master), Bonifacio, Augusto y Espinoza, Juan Manuel (Scrum Team).
 * Se discutieron las HU (tanto Scrum Team como Product Owner y Scrum Master) que se encontraban en la pila de historias, asignándoles esfuerzo a través del método Planning Poker.
 
