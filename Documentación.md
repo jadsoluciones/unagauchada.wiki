@@ -8,7 +8,7 @@ SRS (srs)  [Abrir Doc] (https://docs.google.com/document/d/1HIVzmxUVweoifzJoOKT2
 
 
 ### Entrega 2:
-Diagrama de clases (d01) [Descargar imagen] (https://dl.dropboxusercontent.com/u/13230916/erd.pdf)  
+Diagrama de clases (d01) [Descargar imagen] (https://drive.google.com/open?id=0B7W6uWv-Bl_ya0ktb3FwQ20zTkU)  
 Pila de Producto (sólo como miembro del proyecto en Pivotal Tracker) [Link] (https://goo.gl/tku6VE)
 
 
