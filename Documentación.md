@@ -13,7 +13,7 @@ Pila de Producto (sólo como miembro del proyecto en Pivotal Tracker) [Link] (ht
 
 
 ### Entrega 3:
-Plan de Gestión de Proyecto (pgp) [Descargar PDF] (https://goo.gl/wh0yZ8) / [Abrir Doc] (https://goo.gl/wZWDFh)
+Plan de Gestión de Proyecto (pgp) [Descargar PDF] (https://drive.google.com/open?id=0B7W6uWv-Bl_yeWlvb0cyckFZTGc) / [Abrir Doc] (https://goo.gl/wZWDFh)
 
 
 ### Entrega 4:
