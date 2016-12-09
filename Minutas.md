@@ -64,7 +64,7 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 
 ### Sprint N°3:
 * Duración: Desde 23/11/16 hasta 07/12/16.
-* Contenido: Se corrigieron las tres HU que no habían cumplido con los requisitos del Product Owner. Se trabaja en el módulo de historial de gauchadas, reportes para administradores, preguntas y respuestas en gauchadas, finalización y envío de puntos de gauchada, módulo de eliminación de gauchadas/preguntas/respuestas y FAQs.
+* Contenido: Se corrigieron las dos HU que no habían cumplido con los requisitos del Product Owner. Se trabaja en el módulo de historial de gauchadas, reportes para administradores, preguntas y respuestas en gauchadas, finalización y envío de puntos de gauchada, módulo de eliminación de gauchadas/preguntas/respuestas y FAQs.
 * Módulo de historial de gauchadas iniciado el 24/11/16 finalizado 02/12/16.
 * Reportes para administradores iniciado el 29/11/16 finalizado 02/12/16.
 * Preguntas y respuestas iniciado el 27/11/16 finalizado el 02/12/16.
