@@ -6,4 +6,4 @@
 - Espinoza, Juan Manuel - juancho_g014@hotmail.com - Rol: Scrum Team
 
 **Descripción del proyecto: _gauchada.com_**  
-gauchada.com será una aplicación que funcionará en un entorno WEB que permitirá a la gente publicar sus solicitudes de ayuda en una problemática dada para ser resueltas por la comunidad. Los usuarios deben poseer puntos para pedir ayuda, los cuales se consiguen ayudando a otros usuarios o bien comprándolos.
+gauchada.com es una aplicación que funciona en un entorno WEB que permite a la gente publicar sus solicitudes de ayuda en una problemática dada para ser resueltas por la comunidad. Los usuarios deben poseer puntos para pedir ayuda, los cuales se consiguen ayudando a otros usuarios o bien comprándolos.
