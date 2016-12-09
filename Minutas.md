@@ -57,7 +57,7 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 
 ### Planificación Sprint N°3:
 * Lugar: Facultad de Informática, Universidad Nacional de La Plata.
-* Fecha/Hora/Duración de la entrevista: 23/11/16 - 13:30hs - 20 min.
+* Fecha/Hora/Duración: 23/11/16 - 13:30hs - 20 min.
 * Integrantes de la reunión: Netramonti, Nancy (Product Owner), Arambarri, Delfina(Scrum Master), Bonifacio, Augusto y Espinoza, Juan Manuel (Scrum Team).
 * Se discutieron las HU (tanto Scrum Team como Product Owner y Scrum Master) que se encontraban en la pila de historias, asignándoles esfuerzo a través del método Planning Poker.
 
@@ -75,6 +75,6 @@ En la presente sección se encuentran las minutas de las reuniones presenciales 
 
 ### Demo N°3:
 * Lugar: Universidad Nacional de La Plata.
-* Fecha/Hora/Duración de la demo: 07/12/16 - 13:00hs - 30 min.
+* Fecha/Hora/Duración: 07/12/16 - 13:00hs - 30 min.
 * Integrantes de la reunión: Netramonti, Nancy (Product Owner), Arambarri, Delfina (Scrum Master), Bonifacio, Augusto y Espinoza, Juan Manuel (Scrum Team).
 * Siendo guiado por la Scrum Master, el Product Owner verificó primero las HU rechazadas del Sprint 2, aprobándolas. Luego se realizó la verificación de las correspondientes al sprint 3, estableciendo que se habían cumplido los objetivos y aprobando de esta manera la totalidad del sistema.
