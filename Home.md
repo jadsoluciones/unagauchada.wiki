@@ -6,9 +6,9 @@
 - Espinoza, Juan Manuel - juancho_g014@hotmail.com
 
 El rol de Scrum Master fue rotando a través de los Sprints, siendo el resto Scrum Team.
-Sprint 1: Bonifacio, Augusto
-Sprint 2: Espinoza, Juan Manuel
-Sprint 3: Arambarri, Delfina.
+- Sprint 1: Bonifacio, Augusto
+- Sprint 2: Espinoza, Juan Manuel
+- Sprint 3: Arambarri, Delfina.
 
 
 **Descripción del proyecto: _gauchada.com_**  
